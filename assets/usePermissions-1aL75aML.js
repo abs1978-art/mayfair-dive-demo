@@ -1,0 +1,1 @@
+import{$n as e,Bn as t,Da as n,ba as r,er as i,nr as a,rr as o,tr as s}from"./index-TQJbj6E8.js";var c=n(r(),1);function l(){let{role:n}=t();return c.useMemo(()=>({role:n,canRead:e=>n!==void 0&&i(n,e),canReadGroup:(e,t)=>n!==void 0&&s(n,e,t),canWrite:(e,t)=>n!==void 0&&o(n,e,t),canCreate:t=>n!==void 0&&e(n,t),canRemove:e=>n!==void 0&&a(n,e)}),[n])}export{l as t};

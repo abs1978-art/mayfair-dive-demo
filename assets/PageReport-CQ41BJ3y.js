@@ -1,0 +1,1 @@
+import{Bn as e,Zn as t,fa as n}from"./index-TQJbj6E8.js";import{t as r}from"./ReportButtons-DydO7Zt6.js";var i=n();function a({id:n,params:a={}}){let{role:o}=e();return o&&t(o,n)?i.jsx(r,{id:n,params:a}):null}export{a as t};

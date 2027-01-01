@@ -1,0 +1,1 @@
+const e=self;setInterval(()=>e.postMessage(0),1e3);

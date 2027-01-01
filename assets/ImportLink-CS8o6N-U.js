@@ -1,0 +1,1 @@
+import{fa as e,ha as t,pa as n}from"./index-TQJbj6E8.js";import{t as r}from"./usePermissions-1aL75aML.js";var i=e();function a({kind:e}){let{t:a}=n(`import`),o=r();return!o.canCreate(e)||o.role===`diver`?null:i.jsx(t,{className:`md-btn mdm-btn-link`,to:`/${e}/import`,children:a(`link`)})}export{a as t};

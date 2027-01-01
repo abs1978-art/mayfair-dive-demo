@@ -1,0 +1,1 @@
+import{fa as e,ha as t,pa as n,st as r}from"./index-TQJbj6E8.js";var i=e();function a({controls:e}){let{t:a}=n(`dives`),{offlinePin:o}=r();return!e||o===`ready`||o===`unknown`?null:i.jsxs(`p`,{className:`mdd-loud`,"data-testid":`no-offline-pin`,"data-state":o,children:[a(`offlinePin.${o}`),` `,i.jsx(t,{to:`/account`,children:a(`offlinePin.set`)})]})}export{a as t};

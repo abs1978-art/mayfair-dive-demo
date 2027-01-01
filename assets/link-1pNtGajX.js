@@ -1,0 +1,1 @@
+import{Et as e,fa as t,pa as n}from"./index-TQJbj6E8.js";import{t as r}from"./NeedsServer-S61jzGfp.js";var i=t(),a=`link`;function o(){let{t}=n(`link`);return i.jsx(e,{title:t(`title`),children:i.jsxs(`div`,{className:`mds-sheet`,children:[i.jsx(`p`,{children:t(`intro`)}),i.jsx(r,{what:a})]})})}export{o as default};

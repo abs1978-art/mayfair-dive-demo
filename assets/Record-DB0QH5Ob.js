@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./document-B43shSar.js";import{t as n}from"./def-DINEPxlv.js";import{fa as r}from"./index-TQJbj6E8.js";var i=r();function a(){return i.jsx(e,{def:n,children:e=>i.jsx(t,{def:n,state:e})})}export{a as default};

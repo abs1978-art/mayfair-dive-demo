@@ -1,0 +1,1 @@
+import{t as e}from"./NeedsServer-S61jzGfp.js";import{fa as t}from"./index-TQJbj6E8.js";var n=t(),r=`reports`,i=()=>n.jsx(e,{what:r});export{i as t};

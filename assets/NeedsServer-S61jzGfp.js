@@ -1,0 +1,1 @@
+import{fa as e,pa as t}from"./index-TQJbj6E8.js";var n=e();function r({what:e}){let{t:r}=t(`demo`);return n.jsxs(`p`,{role:`note`,className:`mdx-needs md-no-print`,"data-testid":`needs-server`,"data-what":e,children:[n.jsx(`strong`,{children:r(`needsServer.${e}`)}),` `,r(`needsServer.line`)]})}export{r as t};

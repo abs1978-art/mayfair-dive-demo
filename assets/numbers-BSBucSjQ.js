@@ -1,0 +1,1 @@
+function e(e){let t=/^(\d{1,6})(?:[.,](\d{1,2}))?$/.exec(e.trim());return t?Number(t[1])*100+Number((t[2]??``).padEnd(2,`0`)):null}function t(e){let t=e.trim();return/^\d{1,5}$/.test(t)?Number(t)*60:null}var n=e=>typeof e==`number`?String(e/100):``,r=e=>typeof e==`number`?String(e/60):``;export{t as i,n,r,e as t};
